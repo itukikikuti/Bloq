@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29326.143
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test", "Test\Test.csproj", "{AD7E2554-4FEF-42F3-9317-CEF2F32E6B7A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bloq", "Bloq\Bloq.csproj", "{DB22077C-E0B0-43C8-81DF-4B7E310B2324}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD7E2554-4FEF-42F3-9317-CEF2F32E6B7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD7E2554-4FEF-42F3-9317-CEF2F32E6B7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD7E2554-4FEF-42F3-9317-CEF2F32E6B7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD7E2554-4FEF-42F3-9317-CEF2F32E6B7A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB22077C-E0B0-43C8-81DF-4B7E310B2324}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB22077C-E0B0-43C8-81DF-4B7E310B2324}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB22077C-E0B0-43C8-81DF-4B7E310B2324}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB22077C-E0B0-43C8-81DF-4B7E310B2324}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E556683-60E0-422D-804D-C223E2E04BB5}
+	EndGlobalSection
+EndGlobal
